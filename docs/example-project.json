@@ -1,0 +1,33 @@
+{
+  "project": {
+    "id": "prj-gearbox",
+    "name": "EV Gearbox",
+    "description": "Planetary gearbox prototype for motion, FEA, and CAM validation."
+  },
+  "members": [
+    { "userId": "u-admin", "role": "admin" },
+    { "userId": "u-eng-1", "role": "engineer" },
+    { "userId": "u-view-1", "role": "viewer" }
+  ],
+  "model": {
+    "name": "Input Shaft",
+    "parameters": {
+      "length": 120,
+      "width": 42,
+      "radius": 12,
+      "angle": 45
+    },
+    "features": [
+      { "type": "sketch", "id": "sk1" },
+      { "type": "extrude", "id": "ex1", "depth": 80 },
+      { "type": "fillet", "id": "fi1", "radius": 2.5 }
+    ]
+  },
+  "assembly": {
+    "name": "Shaft + Bearing",
+    "parts": ["shaft", "bearing"],
+    "constraints": [
+      { "type": "revolute", "partA": "shaft", "partB": "bearing", "axis": "z" }
+    ]
+  }
+}

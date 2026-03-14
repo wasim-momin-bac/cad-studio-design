@@ -1,0 +1,16 @@
+
+> nextjs-ts-tailwind@0.1.0 predev
+> node scripts/cleanup-dev-lock.mjs
+
+[predev] Removed stale .next/dev/lock
+
+> nextjs-ts-tailwind@0.1.0 dev
+> next dev --webpack
+
+▲ Next.js 16.1.6 (webpack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.3.62:3001
+- Environments: .env.local
+
+✓ Starting...
+[?25h
